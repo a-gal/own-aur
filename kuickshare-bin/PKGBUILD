@@ -1,6 +1,6 @@
 # Maintainer: Al galaktionov8 at gmail dot com
 pkgname=kuickshare-bin
-pkgver=1.11.1
+pkgver=2.0.0
 pkgrel=1
 pkgdesc="Quick Share client for KDE Plasma (prebuilt binary)"
 arch=('x86_64')
@@ -12,7 +12,7 @@ conflicts=('kuickshare' 'kuickshared')
 source=(
   "KuickShare-x86_64-${pkgver}.tar.gz::https://github.com/the-beper/KuickShare/releases/download/v${pkgver}/KuickShare-x86_64.tar.gz"
 )
-sha256sums=('a7bd7e96257a738e35bf9d46cc405ba652ee39a61f039e456dad5df461fdaabe')
+sha256sums=('7851e29491b9dec1ecd61fed564a80d1d533b719e1efe187d12d0e9f083bb12f')
 
 package() {
   srcroot="$srcdir/KuickShare-$pkgver-x86_64/usr/share/kuickshare"
