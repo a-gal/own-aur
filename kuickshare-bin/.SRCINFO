@@ -1,6 +1,6 @@
 pkgbase = kuickshare-bin
 	pkgdesc = Quick Share client for KDE Plasma (prebuilt binary)
-	pkgver = 2.0.2
+	pkgver = 2.1.0
 	pkgrel = 1
 	url = https://github.com/the-beper/KuickShare
 	arch = x86_64
@@ -12,7 +12,7 @@ pkgbase = kuickshare-bin
 	provides = kuickshared
 	conflicts = kuickshare
 	conflicts = kuickshared
-	source = KuickShare-x86_64-2.0.2.tar.gz::https://github.com/the-beper/KuickShare/releases/download/v2.0.2/KuickShare-x86_64.tar.gz
-	sha256sums = 5c83407c20dce1cf59de3f1701c2debf111856e381533b9973a2d4ec130df5e7
+	source = KuickShare-x86_64-2.1.0.tar.gz::https://github.com/the-beper/KuickShare/releases/download/v2.1.0/KuickShare-x86_64.tar.gz
+	sha256sums = bce864719b9839fd41b93176a47e15c83f990c9a10556c6541bb6ffa501d59b7
 
 pkgname = kuickshare-bin
